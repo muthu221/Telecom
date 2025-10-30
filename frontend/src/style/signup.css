@@ -1,0 +1,101 @@
+/* --- General Body Styles (min-h-screen bg-gray-100 flex...) --- */
+.sw-app-container {
+    min-height: 100vh;
+    /* Using global variable --muted for the light background color */
+    background-color: var(--muted); 
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 1rem; /* p-4 */
+}
+
+/* --- Card Styles (bg-white p-8 rounded-xl shadow-2xl) --- */
+.sw-card-base {
+    /* Using global variable --card-bg for white background */
+    background-color: var(--card-bg);
+    padding: 2rem; /* p-8 */
+    /* Using global variable --radius-lg for rounded corners */
+    border-radius: var(--radius-lg); 
+    /* Using global variable --shadow-2xl for deep shadow */
+    box-shadow: var(--shadow-2xl); 
+    width: 100%;
+    max-width: 28rem; /* max-w-md */
+    margin-left: auto;
+    margin-right: auto;
+}
+
+/* --- Input Fields (p-3 border...) --- */
+.sw-form-input {
+    padding: 0.75rem; /* p-3 */
+    /* Using global variable --border for input border */
+    border: 1px solid var(--border);
+    /* Using global variable --radius for border radius */
+    border-radius: var(--radius); 
+    transition: all 150ms ease-in-out;
+}
+
+.sw-form-input:focus {
+    outline: none;
+    /* Focus color aligned with primary blue */
+    border-color: var(--primary-blue); 
+}
+
+/* Specific style for OTP input */
+.sw-form-input-otp {
+    border: 2px solid var(--emerald); 
+    padding: 0.75rem;
+    border-radius: var(--radius); 
+    transition: all 150ms ease-in-out;
+    /* Ensure text alignment and size are applied via global utilities in JSX */
+}
+
+.sw-form-input-otp:focus {
+    outline: none;
+    border-color: var(--emerald);
+}
+
+/* --- Success/Info Container Styles --- */
+.sw-success-box {
+    text-align: center;
+    padding: 1.5rem; /* p-6 */
+    /* Light background color for success box */
+    background: #f0fdfa; 
+    border-radius: var(--radius-lg);
+    border: 1px solid var(--emerald);
+    box-shadow: var(--shadow-sm);
+}
+
+/* Success box inner section with phone number */
+.sw-phone-display {
+    background-color: var(--background);
+    border: 1px dashed var(--emerald);
+    box-shadow: var(--shadow-sm);
+    padding: 1rem; /* p-4 */
+    border-radius: var(--radius);
+}
+
+
+/* --- Primary (Blue/Indigo) Button --- */
+.sw-btn-primary {
+    /* Uses gradient from global CSS if button-primary is also applied, otherwise uses primary blue */
+    background: var(--primary-blue); 
+    color: white;
+    font-weight: 600;
+}
+.sw-btn-primary:hover:not(:disabled) {
+    /* Slightly darker blue for hover effect */
+    background: #1e40af; 
+}
+
+
+/* --- Success (Emerald/Green) Button --- */
+.sw-btn-success {
+    background: var(--emerald); 
+    color: white;
+    font-weight: 600;
+}
+.sw-btn-success:hover:not(:disabled) {
+    /* Slightly darker emerald for hover effect */
+    background: #059669; 
+}

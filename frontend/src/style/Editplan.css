@@ -1,0 +1,61 @@
+.edit-plan-container {
+    flex: 1;
+    padding: 20px;
+  }
+.header {
+    background: #fff;
+    padding: 10px 20px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+  }
+  .header .logo {
+    font-size: 1.5em;
+    font-weight: bold;
+    color: #2C3E50;
+  }
+  .plan-details {
+    background-color: #f9f9f9;
+    padding: 30px;
+    max-width: 500px;
+    margin: 0 auto;
+    border-radius: 12px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  }
+  
+  .edit-form {
+    display: flex;
+    flex-direction: column;
+  }
+  
+  .edit-form label {
+    margin-bottom: 5px;
+    font-weight: 500;
+    color: #333;
+  }
+  
+  .edit-form input {
+    padding: 10px;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font-size: 1rem;
+  }
+  
+ #plan-button {
+    padding: 12px;
+    background-color: rgb(43, 61, 79);
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: background-color 0.3s;
+  }
+  
+#plan-button:hover {
+    background-color: #34495e;;
+  }
+  

@@ -1,0 +1,233 @@
+/* ========================================================================= */
+/* 🏠 home.css: HOME PAGE SCOPED STYLES */
+/* Apply this ONLY to the Home Page component, wrapped in <div class="home-page"> */
+/* ========================================================================= */
+
+.home-page {
+  /* --- HOME PAGE TYPOGRAPHY OVERRIDES (SCOPED) --- */
+  /* These Hx/p styles ONLY apply to elements inside .home-page */
+  h1 {
+    font-size: 2.25rem;
+    font-weight: 600;
+    line-height: 1.2;
+  }
+
+  h2 {
+    font-size: 1.875rem;
+    font-weight: 600;
+    line-height: 1.3;
+  }
+
+  h3 {
+    font-size: 1.5rem;
+    font-weight: 600;
+    line-height: 1.4;
+  }
+
+  h4 {
+    font-size: 1.25rem;
+    font-weight: 600;
+    line-height: 1.4;
+  }
+
+  p {
+    font-size: 1rem;
+    line-height: 1.6;
+  }
+  
+  /* --- HOME PAGE SPECIFIC CLASSES ('home-' prefix) --- */
+  .home-header-bar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    z-index: 50;
+    background-color: rgba(255, 255, 255, 0.9); /* Increased opacity slightly */
+    backdrop-filter: blur(12px);
+    border-bottom: 1px solid var(--border);
+    padding: 0.75rem 0;
+  }
+
+  .home-logo-box {
+    width: 2.5rem;
+    height: 2.5rem;
+    border-radius: var(--radius-lg);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(
+      to bottom right,
+      var(--primary-blue),
+      var(--primary-purple)
+    );
+    color: white;
+    font-weight: 600;
+  }
+
+  .home-active-plan-card {
+    padding: 1.5rem;
+    margin-bottom: 2rem;
+    background: linear-gradient(
+      to bottom right,
+      var(--primary-blue),
+      var(--primary-purple)
+    );
+    color: white;
+    border-radius: var(--radius-lg);
+  }
+
+  .home-planstat-box {
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(10px);
+    border-radius: var(--radius-lg);
+    padding: 1rem;
+  }
+
+  .home-usage-iconbox {
+    width: 2.5rem;
+    height: 2.5rem;
+    border-radius: var(--radius-lg);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    flex-shrink: 0;
+  }
+
+  .home-plan-selector-card {
+    position: relative;
+    padding: 1.5rem;
+    background: rgba(255, 255, 255, 0.8);
+    backdrop-filter: blur(10px);
+    border-radius: var(--radius-lg);
+    border: 1px solid var(--border);
+    box-shadow: var(--shadow-sm);
+  }
+
+  .home-plan-highlighted {
+    border: 2px solid var(--primary-blue);
+    box-shadow: var(--shadow-lg);
+  }
+
+  .home-plan-active {
+    border: 2px solid var(--green);
+    box-shadow: var(--shadow-lg);
+  }
+
+  .home-plan-label {
+    position: absolute;
+    top: -0.75rem;
+    left: 50%;
+    transform: translateX(-50%);
+  }
+
+  .home-quickaction-card {
+    padding: 1.5rem;
+    background: rgba(255, 255, 255, 0.8);
+    backdrop-filter: blur(10px);
+    transition: box-shadow 0.3s;
+    cursor: pointer;
+  }
+
+  .home-quickaction-card:hover {
+    box-shadow: var(--shadow-lg);
+  }
+
+  .home-quickaction-iconbox {
+    width: 3rem;
+    height: 3rem;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+  }
+
+  .home-notification-dot {
+    position: absolute;
+    top: 0.5rem;
+    right: 0.5rem;
+    width: 0.5rem;
+    height: 0.5rem;
+    background: var(--red);
+    border-radius: 50%;
+  }
+
+  .home-user-circle {
+    width: 2.5rem;
+    height: 2.5rem;
+    border-radius: 50%;
+    background: linear-gradient(
+      to bottom right,
+      var(--primary-blue),
+      var(--primary-purple)
+    );
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    font-weight: 600;
+  }
+/* Add these styles INSIDE the .home-page { ... } block in home.css */
+
+/* 1. The container for the buttons */
+.home-toggle-buttons {
+  /* Use flexbox to arrange the buttons horizontally */
+  display: flex;
+  /* Ensure the container itself uses the radius for a nice outer shape */
+  border-radius: var(--radius-full);
+  /* Use muted background to separate it from the content */
+  background-color: var(--muted);
+  /* Optional: gives a slight visual lift */
+  box-shadow: var(--shadow-sm);
+  /* Control the component's width */
+  max-width: fit-content;
+  /* Small gap between the buttons, though the button margins cover this */
+  gap: 4px;
+  /* Add padding to the container to create a border effect around the buttons */
+  padding: 4px; 
+}
+
+/* 2. The individual buttons (default/unselected state) */
+.home-toggle-btn {
+  /* Inherit the base button properties but override them */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex: 1; /* Makes them fill the available space evenly */
+  padding: 0.5rem 1.25rem;
+  font-size: 0.9rem;
+  font-weight: 500;
+  border: none;
+  background-color: transparent; /* Default transparent background */
+  color: var(--muted-foreground); /* Default text color */
+  cursor: pointer;
+  transition: all 0.2s ease;
+  border-radius: var(--radius-full);
+  white-space: nowrap;
+}
+
+/* 3. The selected/active state (the key improvement) */
+.home-toggle-btn.selected {
+  /* Active button stands out */
+  background-color: var(--card-bg); /* Use card background (white) */
+  color: var(--foreground); /* Use dark foreground text */
+  box-shadow: var(--shadow-sm); /* Lift the selected button */
+  font-weight: 600; /* Make text bolder */
+}
+
+/* Optional: Hover state for unselected buttons */
+.home-toggle-btn:not(.selected):hover {
+  color: var(--foreground); /* Darken text slightly on hover */
+  background-color: var(--accent);
+}
+  /* --- HOME PAGE SCOPED RESPONSIVE OVERRIDES --- */
+  @media (max-width: 768px) {
+    h1 {
+      font-size: 2rem;
+    }
+    h2 {
+      font-size: 1.5rem;
+    }
+  }
+}

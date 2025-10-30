@@ -1,0 +1,127 @@
+.login-container1 {
+ background-color: #d4d3d3;
+    font-family: Arial, sans-serif;
+    display: flex;
+justify-content: center;
+align-items: center;
+width: 100vw;
+height: 100vh;
+}
+p {
+cursor:text;
+}
+
+.error {
+color: red;
+font-size: 0.85rem;
+margin-top: 5px;
+display: block;
+ }
+
+
+a {
+color:inherit;
+text-decoration:none;
+font-size: 13px;
+}
+#at{
+ display: flex;
+flex-direction: column;
+background-color: rgb(255, 255, 255);
+    /* NEW: Ensure the input container is explicitly sized and centered */
+    width: 300px;
+    margin: 0 auto; 
+}
+.login-container {
+width: 1300px;
+height :650px;
+background-color: rgb(255, 255, 255);
+border-radius: 8px;
+box-shadow: 0 0 15px rgba(0,0,0,0.1);
+display: flex;
+ flex-direction: row;
+ justify-content: space-around;
+align-items: center;
+}
+#form1{
+ background-color: rgb(255, 255, 255);
+display: flex;
+ flex-direction: column;
+justify-content: center;
+ row-gap: 30px;
+}
+#form{
+ height:200px;
+ display: flex;
+ flex-direction: column;
+justify-content: center;
+ align-items: center;
+ row-gap: 100px;
+ background-color: rgb(255, 255, 255);
+}
+#logo{
+ width: 100px;
+height:50px;
+}
+
+#name{
+ max-width: 400px;
+ height:50px;
+}
+.logo{
+ /* CRITICAL CHANGES FOR ALIGNMENT */
+display: flex;
+ flex-direction: column; /* Changed to column to stack logo and name */
+ justify-content: center;
+    align-items: center; /* Centers children horizontally */
+    /* Set width to match the input/button container */
+    width: 300px; 
+    margin: 0 auto; 
+}
+#username {
+ width: 300px;
+ padding: 10px;
+    /* CHANGED: Removed left/right margin to prevent offset */
+ margin: 10px 0; 
+ border: 1px solid #ccc;
+ border-radius: 4px;
+}
+#password {
+ width: 300px;
+ padding: 10px;
+    /* CHANGED: Removed left/right margin to prevent offset */
+ margin: 10px 0; 
+ border: 1px solid #ccc;
+ border-radius: 4px;
+}
+#hi{
+display: flex;
+ flex-direction: column;
+    align-items: center;
+ row-gap: 20px;
+}
+#hello {
+ width: 250px;
+ padding: 10px;
+ background-color: rgb(43, 61, 79); 
+ color: white;
+border: none;
+ border-radius: 4px;
+ cursor: pointer;
+}
+
+#hello:hover {
+ background-color: #34495e; 
+}
+#img{
+ background-color: rgb(255, 255, 255);
+ height: 650px;
+ display:flex;
+align-items: center;
+}
+
+#bg{
+ max-width: 800px;
+ height: 600px;
+ border-radius: 9px;
+}
